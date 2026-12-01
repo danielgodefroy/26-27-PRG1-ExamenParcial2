@@ -19,3 +19,4 @@ public class Examen {
         System.out.flush();
     }
 }
+String[] mosaicos = {e dibujo de cada materiales
