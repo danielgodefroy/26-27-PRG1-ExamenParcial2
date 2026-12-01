@@ -20,3 +20,5 @@ public class Examen {
     }
 }
 String[] mosaicos = {e dibujo de cada materiales
+String[] materiales = { "suelo", "pared", "agua", "árbol" };
+int filas = 15;
